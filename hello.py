@@ -1,0 +1,1 @@
+print("Hello from my Git practice repository!")
